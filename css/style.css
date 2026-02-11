@@ -1,0 +1,40 @@
+.text-justify{
+    text-align: justify;
+}
+.icons{
+    height: 50px;
+    width: 70px;
+    border: 1px solid white;
+
+}
+#contact{
+    height: 300px;
+    background-image: url('../images/about.jpg');
+    background-size: cover;
+
+}
+#contact .col-sm-12{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*background-color: rgba(0, 0, 0,0.5);*/
+    backdrop-filter: blur(10px);
+
+}
+.news-card{
+    transition: 0.8s ease;
+}
+.news-card:hover{
+    transform: translateY(-20px);
+}
+.zoom-card>div{
+    overflow: hidden;
+    border-radius: 5px 5px 0 0;
+}
+.zoom-card>div>img{
+    transition: .7s ease;
+}
+.zoom-card:hover div>img{
+    transform: scale(1.2);
+    
+}
